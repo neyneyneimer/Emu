@@ -1,0 +1,6 @@
+{
+  "name": "Android Web Hub",
+  "description": "A highly polished Material You productivity hub optimized with haptics, swipe actions, and gesture bottom sheets for Android WebViews.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
